@@ -1,0 +1,27 @@
+﻿# Ignore generated artifacts and profile data
+node_modules/
+dist/
+profiles/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Build outputs
+*.exe
+*.zip
+*.7z
+*.blockmap
+# Logs and temporary databases
+*.log
+*.pma
+*.db
+*.db-journal
+*.lock
+# Mac files
+._*
+# VS Code
+.vscode/
+# npm cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json

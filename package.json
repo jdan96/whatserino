@@ -1,0 +1,36 @@
+{
+  "name": "whatsapp-hub",
+  "version": "1.0.0",
+  "description": "Multi-account WhatsApp desktop hub",
+  "main": "main.js",
+  "author": "Whatserino Team <support@whatserino.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.whatserino.app",
+    "productName": "Whatserino",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "icon": "assets/icon.ico",
+    "win": {
+      "target": ["nsis"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^43.1.1",
+    "electron-builder": "^26.15.3"
+  }
+}
